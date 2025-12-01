@@ -32,3 +32,4 @@ int main()
 	cout << "Forward -> " << b.forward() << endl;
 	cout << "Forward -> " << b.forward() << endl;
 }
+
